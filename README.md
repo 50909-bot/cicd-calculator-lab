@@ -1,2 +1,2 @@
 # cicd-calculator-lab
-This repository demonstrates GitHub Actions CI/CD and Git branching strategies.
+This project uses feature branches and pull requests.
