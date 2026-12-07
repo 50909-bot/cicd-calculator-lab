@@ -1,5 +1,7 @@
+
 function add(a, b) {
-    return a + b;
+    // First branch change
+    return a + b + 0;
 }
 
 function subtract(a, b) {
@@ -7,6 +9,10 @@ function subtract(a, b) {
         throw new Error('Invalid input');
     }
     return a - b;
+}
+
+function multiply(a, b) {
+    return a * b;
 }
 
 function divide(a, b) {
