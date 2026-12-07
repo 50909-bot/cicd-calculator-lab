@@ -1,7 +1,7 @@
 
 function add(a, b) {
     // First branch change
-    return a + b + 1;
+    return a + b ;
 }
 
 function subtract(a, b) {
